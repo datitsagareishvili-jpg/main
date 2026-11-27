@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Google</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <nav class="top-links" aria-label="Main navigation">
+            <a href="https://mail.google.com/">Gmail</a>
+            <a href="https://www.google.com/imghp">Images</a>
+            <button class="apps-button" type="button" aria-label="Google apps">⠿</button>
+            <a class="sign-in" href="https://accounts.google.com/">Sign in</a>
+        </nav>
+    </header>
+
+    <main class="search-home">
+        <div class="wordmark" aria-label="Google">
+            <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+        </div>
+
+        <form class="search-form" action="https://www.google.com/search" method="get" role="search">
+            <label class="sr-only" for="search">Search</label>
+            <div class="search-box">
+                <span class="search-icon" aria-hidden="true"></span>
+                <input id="search" type="search" name="q" autocomplete="off">
+                <span class="mic-icon" aria-hidden="true">🎙</span>
+            </div>
+            <div class="search-actions">
+                <button type="submit">Google Search</button>
+                <button type="submit" name="btnI" value="1">I'm Feeling Lucky</button>
+            </div>
+        </form>
+
+        <p class="language-offer">Google offered in: <a href="#">العربية</a></p>
+    </main>
+
+    <footer class="footer">
+        <div class="country">United States</div>
+        <div class="footer-links">
+            <nav aria-label="About">
+                <a href="https://about.google/">About</a>
+                <a href="https://ads.google.com/">Advertising</a>
+                <a href="https://www.google.com/services/">Business</a>
+                <a href="https://www.google.com/search/howsearchworks/">How Search works</a>
+            </nav>
+            <nav aria-label="Policies">
+                <a href="https://policies.google.com/privacy">Privacy</a>
+                <a href="https://policies.google.com/terms">Terms</a>
+                <a href="https://www.google.com/preferences">Settings</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
